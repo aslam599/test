@@ -1,6 +1,6 @@
-//! Glue Meteor Horizon ke `Game` (module `crate::game::meteor_horizon_glue`).
-//! Helper injection memanggil method `meteor_*` di sini. State + setting +
-//! logika murni ada di runtime.rs (`meteor_horizon_rt`).
+// Glue Meteor Horizon ke `Game` (module `crate::game::meteor_horizon_glue`).
+// Helper injection memanggil method `meteor_*` di sini. State + setting +
+// logika murni ada di runtime.rs (`meteor_horizon_rt`).
 
 use crate::game::meteor_horizon_rt as rt;
 use crate::game::{Game, Screen};

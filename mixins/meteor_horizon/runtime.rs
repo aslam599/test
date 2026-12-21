@@ -1,11 +1,11 @@
-//! Meteor Horizon (format native lama / horizon-mixins): logika murni +
-//! setting + state. File ini juga library standalone (Cargo.toml root),
-//! jadi tidak boleh menyentuh tipe game. Glue ke `Game` ada di glue.rs.
-//!
-//! Lima modul: Hitboxes, Attribute Swap, Better Tooltips, Freecam,
-//! Inventory Tweaks. Setting disimpan per-key lewat
-//! `native_setting`/`native_set_setting` (folder data mod), diedit dari
-//! Options > Mods > Meteor Horizon (tombol-tombol, klik = ganti nilai).
+// Meteor Horizon (format native lama / horizon-mixins): logika murni +
+// setting + state. File ini juga library standalone (Cargo.toml root),
+// jadi tidak boleh menyentuh tipe game. Glue ke `Game` ada di glue.rs.
+//
+// Lima modul: Hitboxes, Attribute Swap, Better Tooltips, Freecam,
+// Inventory Tweaks. Setting disimpan per-key lewat
+// `native_setting`/`native_set_setting` (folder data mod), diedit dari
+// Options > Mods > Meteor Horizon (tombol-tombol, klik = ganti nilai).
 
 use std::cell::RefCell;
 
