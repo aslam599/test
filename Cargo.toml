@@ -1,0 +1,13 @@
+[package]
+name = "horizon-mod-meteor-horizon"
+version = "0.2.0"
+edition = "2024"
+license = "MIT"
+description = "Meteor Horizon: Hitboxes, Attribute Swap, Better Tooltips, Freecam, Inventory Tweaks for Horizon (native mixin bundle, old format)"
+
+[lib]
+# Logika murni; file yang sama di-inject sebagai module oleh horizon-mixins.
+path = "mixins/meteor_horizon/runtime.rs"
+
+[workspace]
+resolver = "2"
